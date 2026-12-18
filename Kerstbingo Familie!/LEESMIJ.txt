@@ -1,0 +1,13 @@
+KERSTBINGO FAMILIE! - zo zet je het online (Netlify)
+
+Je hebt een gratis Netlify-account nodig (app.netlify.com).
+
+Makkelijkst, via GitHub:
+1. Maak een gratis account op github.com en maak een nieuwe, lege opslagplaats (repository).
+2. Upload alle bestanden uit deze map, met de mapjes erbij.
+3. Ga in Netlify naar "Add new site", "Import an existing project", kies GitHub en deze opslagplaats.
+4. Laat alle instellingen staan en druk op Deploy.
+
+Let op: slepen naar Netlify Drop werkt NIET, want dan wordt de brievenbus (de map netlify/functions) niet meegenomen.
+
+Daarna open je het adres van je site. Je ziet onder de QR-code "Gedeeld met de kijkers".
